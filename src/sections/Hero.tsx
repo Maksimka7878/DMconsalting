@@ -105,9 +105,9 @@ const Hero = () => {
           {features.map((feature, index) => (
             <div
               key={feature.title}
-              className={`reveal opacity-0 stagger-${index + 1} group p-5 sm:p-6 bg-white/80 backdrop-blur-sm border border-slate-200 rounded-2xl hover:bg-white hover:border-purple-300 hover:shadow-xl hover:shadow-purple-500/10 transition-all duration-300 hover:-translate-y-2`}
+              className={`reveal opacity-0 stagger-${index + 1} group p-5 sm:p-6 bg-white/80 backdrop-blur-sm border border-slate-200 rounded-3xl hover:bg-white hover:border-purple-300 hover:shadow-xl hover:shadow-purple-500/10 transition-all duration-300 hover:-translate-y-2`}
             >
-              <div className="w-11 h-11 mb-3 flex items-center justify-center rounded-xl bg-gradient-to-br from-purple-100 to-blue-100 group-hover:from-purple-200 group-hover:to-blue-200 transition-colors">
+              <div className="w-11 h-11 mb-3 flex items-center justify-center rounded-2xl bg-gradient-to-br from-purple-100 to-blue-100 group-hover:from-purple-200 group-hover:to-blue-200 transition-colors">
                 <feature.icon className="w-5 h-5 text-purple-600" />
               </div>
               <h3 className="text-base font-semibold text-slate-900 mb-1.5">{feature.title}</h3>

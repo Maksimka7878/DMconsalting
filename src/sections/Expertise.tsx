@@ -110,7 +110,7 @@ const Expertise = () => {
           {expertiseItems.map((item, index) => (
             <div
               key={item.title}
-              className={`reveal opacity-0 stagger-${(index % 3) + 1} group p-6 bg-white border border-slate-200 rounded-2xl hover:bg-white hover:border-purple-300 hover:shadow-xl hover:shadow-purple-500/10 transition-all duration-300 hover:-translate-y-1`}
+              className={`reveal opacity-0 stagger-${(index % 3) + 1} group p-6 bg-white border border-slate-200 rounded-3xl hover:bg-white hover:border-purple-300 hover:shadow-xl hover:shadow-purple-500/10 transition-all duration-300 hover:-translate-y-1`}
             >
               <div className="flex items-start gap-4">
                 <div className="w-12 h-12 flex-shrink-0 flex items-center justify-center rounded-xl bg-gradient-to-br from-purple-100 to-blue-100 group-hover:from-purple-200 group-hover:to-blue-200 transition-colors">

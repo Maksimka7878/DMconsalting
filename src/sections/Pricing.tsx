@@ -111,7 +111,7 @@ const Pricing = () => {
           {pricingItems.map((item, index) => (
             <div
               key={item.title}
-              className={`reveal opacity-0 stagger-${index + 1} relative p-6 md:p-8 rounded-3xl transition-all duration-300 hover:-translate-y-2 ${
+              className={`reveal opacity-0 stagger-${index + 1} relative p-6 md:p-8 rounded-[2rem] transition-all duration-300 hover:-translate-y-2 ${
                 item.popular 
                   ? 'bg-gradient-to-br from-purple-100 to-blue-100 border-2 border-purple-300 shadow-xl shadow-purple-500/10' 
                   : 'bg-white border border-slate-200 hover:border-purple-300 hover:shadow-xl hover:shadow-purple-500/10'
@@ -164,7 +164,7 @@ const Pricing = () => {
                 href="https://t.me/Abel121525"
                 target="_blank"
                 rel="noopener noreferrer"
-                className={`flex items-center justify-center gap-2 w-full py-4 rounded-xl text-base font-semibold transition-all duration-300 ${
+                className={`flex items-center justify-center gap-2 w-full py-4 rounded-2xl text-base font-semibold transition-all duration-300 ${
                   item.popular 
                     ? 'bg-gradient-to-r from-purple-600 to-pink-600 text-white hover:shadow-lg hover:shadow-purple-500/30 hover:-translate-y-0.5' 
                     : 'bg-slate-100 text-slate-700 hover:bg-slate-200'

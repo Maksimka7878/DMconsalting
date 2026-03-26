@@ -79,28 +79,28 @@ const About = () => {
 
           {/* Right Column - Stats */}
           <div className="reveal opacity-0 stagger-2 grid grid-cols-2 gap-4">
-            <div className="p-6 bg-white border border-slate-200 rounded-2xl text-center hover:border-purple-300 hover:shadow-lg hover:shadow-purple-500/10 transition-all">
+            <div className="p-6 bg-white border border-slate-200 rounded-3xl text-center hover:border-purple-300 hover:shadow-lg hover:shadow-purple-500/10 transition-all">
               <div className="text-4xl md:text-5xl font-bold bg-gradient-to-r from-purple-600 to-blue-600 bg-clip-text text-transparent mb-2">
                 20+
               </div>
               <div className="text-sm text-slate-600">лет опыта в продажах</div>
             </div>
             
-            <div className="p-6 bg-white border border-slate-200 rounded-2xl text-center hover:border-blue-300 hover:shadow-lg hover:shadow-blue-500/10 transition-all">
+            <div className="p-6 bg-white border border-slate-200 rounded-3xl text-center hover:border-blue-300 hover:shadow-lg hover:shadow-blue-500/10 transition-all">
               <div className="text-4xl md:text-5xl font-bold bg-gradient-to-r from-blue-600 to-cyan-600 bg-clip-text text-transparent mb-2">
                 12+
               </div>
               <div className="text-sm text-slate-600">лет в грузоперевозках</div>
             </div>
             
-            <div className="p-6 bg-white border border-slate-200 rounded-2xl text-center hover:border-cyan-300 hover:shadow-lg hover:shadow-cyan-500/10 transition-all">
+            <div className="p-6 bg-white border border-slate-200 rounded-3xl text-center hover:border-cyan-300 hover:shadow-lg hover:shadow-cyan-500/10 transition-all">
               <div className="text-4xl md:text-5xl font-bold bg-gradient-to-r from-cyan-600 to-teal-600 bg-clip-text text-transparent mb-2">
                 5
               </div>
               <div className="text-sm text-slate-600">лет управления компанией</div>
             </div>
             
-            <div className="p-6 bg-white border border-slate-200 rounded-2xl text-center hover:border-teal-300 hover:shadow-lg hover:shadow-teal-500/10 transition-all">
+            <div className="p-6 bg-white border border-slate-200 rounded-3xl text-center hover:border-teal-300 hover:shadow-lg hover:shadow-teal-500/10 transition-all">
               <div className="text-4xl md:text-5xl font-bold bg-gradient-to-r from-teal-600 to-green-600 bg-clip-text text-transparent mb-2">
                 50+
               </div>

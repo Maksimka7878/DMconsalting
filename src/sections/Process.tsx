@@ -107,7 +107,7 @@ const Process = () => {
           {steps.map((step, index) => (
             <div
               key={step.number}
-              className={`reveal opacity-0 stagger-${(index % 3) + 1} group relative p-6 bg-white border border-slate-200 rounded-2xl hover:bg-white hover:border-blue-300 hover:shadow-xl hover:shadow-blue-500/10 transition-all duration-300 hover:-translate-y-1`}
+              className={`reveal opacity-0 stagger-${(index % 3) + 1} group relative p-6 bg-white border border-slate-200 rounded-3xl hover:bg-white hover:border-blue-300 hover:shadow-xl hover:shadow-blue-500/10 transition-all duration-300 hover:-translate-y-1`}
             >
               {/* Step Number */}
               <div className="absolute -top-3 -right-3 w-10 h-10 flex items-center justify-center bg-gradient-to-br from-blue-500 to-cyan-500 rounded-full text-sm font-bold text-white shadow-lg">

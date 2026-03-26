@@ -93,9 +93,9 @@ const Audit = () => {
               {auditPoints.map((point) => (
                 <div 
                   key={point.title}
-                  className="flex items-start gap-4 p-4 bg-white border border-slate-200 rounded-xl hover:border-cyan-300 hover:shadow-lg hover:shadow-cyan-500/10 transition-all"
+                  className="flex items-start gap-4 p-4 bg-white border border-slate-200 rounded-2xl hover:border-cyan-300 hover:shadow-lg hover:shadow-cyan-500/10 transition-all"
                 >
-                  <div className="w-10 h-10 flex-shrink-0 flex items-center justify-center rounded-lg bg-gradient-to-br from-cyan-100 to-teal-100">
+                  <div className="w-10 h-10 flex-shrink-0 flex items-center justify-center rounded-xl bg-gradient-to-br from-cyan-100 to-teal-100">
                     <point.icon className="w-5 h-5 text-cyan-600" />
                   </div>
                   <div>
